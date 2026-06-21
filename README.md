@@ -11,6 +11,12 @@ Visual language adapted from [FolderGameChallenge](https://github.com/gracemorga
 - Tailwind CSS 4
 - Markdown blog posts in `content/blog/`
 
+## Prerequisites
+
+- Node.js 20+
+- pnpm
+- Cloudflare account with Wrangler authenticated (`pnpm wrangler login`)
+
 ## Development
 
 ```bash
@@ -28,7 +34,7 @@ pnpm release
 
 ## Tickets
 
-Work is tracked as GitHub issues **L1–L19** (one feature = one issue = one commit). See the [Issues](https://github.com/gracemorganmaxwell/learning-journey-os/issues) tab.
+Work is tracked as GitHub issues **L1–L19** (one feature = one issue = one commit).
 
 Commit format:
 
@@ -37,6 +43,10 @@ feat(scope): short summary
 
 Closes #<issue-number>
 ```
+
+## Icon attribution
+
+Retro desktop icons adapted from [FolderGameChallenge](https://github.com/gracemorganmaxwell/FolderGameChallenge) (`feat/foldergamebygracie`).
 
 ## License
 
