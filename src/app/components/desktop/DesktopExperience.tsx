@@ -57,7 +57,8 @@ export function DesktopExperience({
     if (initialWindow) {
       wm.openWindow(initialWindow);
     }
-  }, [initialWindow, wm.openWindow]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- run once on mount
+  }, []);
 
   const frameStyleFor = useCallback(
     (id: DesktopWindowId, rect: DOMRect | null) => {
