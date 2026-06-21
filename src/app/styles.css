@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Bakbak One", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Teko", ui-sans-serif, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Segoe UI Mono", monospace;
+
+  --color-desktop-bg-from: #1e3a8a;
+  --color-desktop-bg-via: #172554;
+  --color-desktop-bg-to: #051018;
+  --color-titlebar-from: #172554;
+  --color-titlebar-to: #0c4a6e;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: linear-gradient(
+    180deg,
+    var(--color-desktop-bg-from) 0%,
+    var(--color-desktop-bg-via) 45%,
+    var(--color-desktop-bg-to) 100%
+  );
+  color: #e2e8f0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+}
